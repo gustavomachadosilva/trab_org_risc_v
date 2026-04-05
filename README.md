@@ -3,9 +3,10 @@
 Este repositório contém o desenvolvimento do primeiro trabalho prático da disciplina INF01113 - Organização de Computadores B, na UFRGS.
 
 ## Grupo 5
-- Membro 1
-- Membro 2
-- ...
+- Gustavo Machado Silva
+- Lucas Gomes de Souza
+- Yasmin Agnes Simão
+- Tiago dos Santos Closs
 
 ## Objetivo
 Implementar um conjunto de instruções do RISC-V nas três organizações disponibilizadas (Monociclo, Multiciclo e Pipeline) utilizando o simulador Logisim.

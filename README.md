@@ -33,7 +33,7 @@ Conforme o edital, as instruções designadas ao Grupo 5 são:
 - [ ] Validar funcionamento (instruções novas + antigas)
 
 ### 2. RISC-V Multiciclo
-- [ ] Implementar `JAL`
+- [x] Implementar `JAL`
 - [x] Implementar `BLT`
 - [ ] Implementar `LHU`
 - [x] Implementar `SRA`

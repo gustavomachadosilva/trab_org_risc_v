@@ -25,7 +25,7 @@ Conforme o edital, as instruções designadas ao Grupo 5 são:
 ## Checklist de Implementação
 
 ### 1. RISC-V Monociclo
-- [ ] Implementar `JAL`
+- [x] Implementar `JAL`
 - [x] Implementar `BLT`
 - [ ] Implementar `LHU`
 - [x] Implementar `SRA`
@@ -36,17 +36,17 @@ Conforme o edital, as instruções designadas ao Grupo 5 são:
 - [ ] Implementar `JAL`
 - [x] Implementar `BLT`
 - [ ] Implementar `LHU`
-- [ ] Implementar `SRA`
+- [x] Implementar `SRA`
 - [x] Implementar `ORI`
 - [ ] Desenhar Diagrama de Estados (para o relatório)
 - [ ] Validar funcionamento (instruções novas + antigas)
 
 ### 3. RISC-V Pipeline
 - [ ] Implementar `JAL`
-- [ ] Implementar `BLT`
+- [x] Implementar `BLT`
 - [ ] Implementar `LHU`
 - [ ] Implementar `SRA`
-- [ ] Implementar `ORI`
+- [x] Implementar `ORI`
 - [ ] Tratar Hazards (se necessário para as novas instruções)
 - [ ] Validar funcionamento (instruções novas + antigas)
 

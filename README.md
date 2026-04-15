@@ -42,10 +42,10 @@ Conforme o edital, as instruções designadas ao Grupo 5 são:
 - [ ] Validar funcionamento (instruções novas + antigas)
 
 ### 3. RISC-V Pipeline
-- [ ] Implementar `JAL`
+- [x] Implementar `JAL`
 - [x] Implementar `BLT`
 - [ ] Implementar `LHU`
-- [ ] Implementar `SRA`
+- [x] Implementar `SRA`
 - [x] Implementar `ORI`
 - [ ] Tratar Hazards (se necessário para as novas instruções)
 - [ ] Validar funcionamento (instruções novas + antigas)
